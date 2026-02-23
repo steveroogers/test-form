@@ -8,8 +8,8 @@ new Vue({
     h(RegForm, {
       props: {
         projectId: 10,
-        // checkboxes: '["18?", "21?"]',
-        // verifyPhone: true,
+        checkboxes: '["18?", "21?"]',
+        verifyPhone: true,
       },
     }),
 }).$mount("#app");
